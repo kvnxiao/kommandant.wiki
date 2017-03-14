@@ -4,14 +4,11 @@ Welcome to the **kommandant** project wiki!
 
 Here you may find useful information regarding how to use this library.
 
-## Functionality
-
-### Lightweight
+## Kommandant is Lightweight
 
 The core module of the library requires the bare minimum in terms of dependencies to make it as lightweight as possible. It requires only a SLF4J logger implementation and Kotlin v1.10 or higher (including `kotlin-stdlib-jre8` and `kotlin-reflect`).
 
 ## How it works
-
 
 ### What constitutes a command?
 A command is simply a container holding information about how it can be executed and what its execution function or method is. A command's execution function can either return no value, or possibly return a value once executed (generic type *T*).
