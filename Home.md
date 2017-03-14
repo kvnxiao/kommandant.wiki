@@ -16,7 +16,11 @@ Kommandant is also lightweight. The core module of the library requires the bare
 
 A command is simply a container that holds property information describing itself, and what sort of execution function / method it has. It simply tells the framework how it should be called (the properties of the command), and once called, what logic it will execute and the results it can produce (the execution function and return type). Through the use of generics, a command's execution function can return any value or no value at all.
 
+### Command activation
+
 Commands are activated by combining their prefix and a valid alias. For example, a command with prefix set as `-` and aliases `[ help, h, hlp ]` can be activated by processing one of the three strings: `-help`, or `-h`, or `-hlp`. Extra arguments can be also passed to the command, for example, `-help 123` where `123` is an extra argument visible to the command.
+
+### Arguments and subcommands
 
 Instead of extra arguments, commands can also have subcommands which when activated, perform different tasks than the main command. For example, if `subtask` was a subcommand of `-help`, calling `-help subtask` would execute `subtask`'s logic, but calling `-subtask` by itself would do nothing.
 
