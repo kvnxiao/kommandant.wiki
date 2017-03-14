@@ -1,5 +1,7 @@
 # Overview
 
+The following two sections will explain how command and subcommand creation and execution works.
+
 ## Creating, registering, and activating commands
 
 Registering and activating commands requires an instance of the `Kommandant` class:
@@ -62,6 +64,27 @@ println(subResult.result!!) // will print 2
 
 ```
 
-## Kotlin
+# Creating Commands
 
-## Java
+As stated in the wiki home page, there are three ways of creating commands:
+
+1. `ICommand` constructor
+2. `CommandBuilder`
+3. `CommandAnn` annotation processing
+
+## CommandBuilder
+
+### Kotlin
+### Java
+
+## Annotation Processing
+
+## The `CommandAnn` annotation
+
+### Kotlin
+### Java
+
+## Using the `ICommand` constructor
+
+### Kotlin
+### Java
