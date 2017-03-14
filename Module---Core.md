@@ -39,7 +39,7 @@ Commands may be added to the registry using `Kommandant#addCommand` on a command
 
 ## Creating, registering, and activating commands
 
-For **Java**, and **more examples** in Kotlin _and_ Java, please go to the [Command creation and execution]() wiki page.
+For **Java**, and **more examples** in Kotlin _and_ Java, please go to the [Command creation & execution](https://github.com/kvnxiao/kommandant/wiki/Command-creation-&-execution) wiki page.
 
 Registering and activating commands requires an instance of the `Kommandant` class:
 
