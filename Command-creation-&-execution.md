@@ -1,3 +1,5 @@
+# Overview
+
 ## Creating, registering, and activating commands
 
 Registering and activating commands requires an instance of the `Kommandant` class:
