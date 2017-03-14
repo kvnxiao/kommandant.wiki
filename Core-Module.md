@@ -109,4 +109,40 @@ println(subResult.result!!) // will print 2
 
 ### A "Hello World" Example with User Input
 
+This hello world example registers a simple void / Unit return type command and prints out "Hello world!" every time it is activated:
 
+```kotlin
+import com.github.kvnxiao.kommandant.Kommandant
+import com.github.kvnxiao.kommandant.command.CommandBuilder
+import com.github.kvnxiao.kommandant.command.CommandBuilder.Companion.execute
+
+fun main(args: Array<String>) {
+    val kommandant = Kommandant()
+
+    kommandant.addCommand(CommandBuilder<Unit>("hello_world")
+            .withPrefix("-")
+            .withAliases("hello", "print")
+            .build(execute {
+        context, opt ->
+        println("Hello world!")
+    }))
+
+    while (true) {
+        println("Please enter your input:")
+        kommandant.process<Any?>(readLine()!!)
+    }
+
+}
+```
+
+Output:
+```
+Please enter your input:
+-hello
+Hello world!
+Please enter your input:
+-print
+Hello world!
+
+...
+```
