@@ -1,0 +1,3 @@
+The configurable module of this library, **kommandant-configurable**, provides an extension class to the core `Kommandant` aggregate class which gives users the functionality of enabling/disabling commands, as well as capability to load or save command properties to a `.json file`.
+
+This may not be useful for use cases like command-line applications, but may serve to be useful in many other cases (for example, the [kommandant-discord](https://github.com/kvnxiao/kommandant-discord) library which uses this module to create an extensive, configurable command framework for Discord bots on the JVM).
