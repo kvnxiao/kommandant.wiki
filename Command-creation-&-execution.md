@@ -1,6 +1,6 @@
 # Command Overview
 
-The following two sections will explain how command and subcommand creation and execution works.
+This page will explain how command and subcommand creation and execution works.
 
 ## Creating, registering, and activating commands
 
