@@ -44,7 +44,7 @@ println(result2.result!!) // will print "abc123 hello world!"
 
 Subcommands are specific arguments of parent command with its own execution logic. Rather than using conditional logic on a command's arguments, subcommands may be added instead to perform a specific task.
 
-For example, a command `-printargs` may have a subcommand `countspaces` which counts the number of spaces in the following arguments provided after the subcommand. Additionally, _subcommands may have their own subcommands_; the hierarchy can run as deep as you need it!
+For example, a command `-printargs` may have a subcommand `countspaces` which counts the number of spaces in the following arguments provided after the subcommand. Additionally, _subcommands may have their own subcommands_; the hierarchy can run as deep as you need it to be!
 
 **NOTE:** By default, if a subcommand is called, all of its parent command functions are suppressed, but this can be changed to enable both the parent and subcommand executing at once by setting the command property `execWithSubCommands` to `true`.
 
