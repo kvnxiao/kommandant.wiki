@@ -18,9 +18,11 @@ A command is simply a container that holds property information describing itsel
 
 ### Command activation
 
-Commands are activated by combining their prefix and a valid alias. For example, a command with prefix set as `-` and aliases `[ help, h, hlp ]` can be activated by processing one of the three strings: `-help`, or `-h`, or `-hlp`. Extra arguments can be also passed to the command, for example, `-help 123` where `123` is an extra argument visible to the command.
+Commands are activated by combining their prefix and a valid alias. For example, a command with prefix set as `-` and aliases `[ help, h, hlp ]` can be activated by processing one of the three strings: `-help`, or `-h`, or `-hlp`.
 
 ### Arguments and subcommands
+
+Arguments can also be passed to the command. For example, processing `-help 123` would run `-help`'s execution function, where `123` is an extra argument also visible to the command as a "context" of the command.
 
 Instead of extra arguments, commands can also have subcommands which when activated, perform different tasks than the main command. For example, if `subtask` was a subcommand of `-help`, calling `-help subtask` would execute `subtask`'s logic, but calling `-subtask` by itself would do nothing.
 
