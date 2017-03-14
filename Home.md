@@ -8,7 +8,7 @@ Here you may find useful information regarding how to use this library.
 
 Kommandant is a command framework fit for any project, whether it may be for a command-line app or for a complex chat system.
 
-The core module of the library requires the bare minimum in terms of dependencies to make it as lightweight as possible. It requires only a SLF4J logger implementation and Kotlin v1.10 or higher (including `kotlin-stdlib-jre8` and `kotlin-reflect`).
+Kommandant is also lightweight. The core module of the library requires the bare minimum in terms of dependencies. It requires only an SLF4J logger implementation and Kotlin v1.10 or higher (including `kotlin-stdlib-jre8` and `kotlin-reflect`).
 
 ## How it works
 
