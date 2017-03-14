@@ -24,7 +24,7 @@ Commands are activated by combining their prefix and a valid alias. For example,
 
 Arguments can also be passed to the command. For example, processing `-help 123` would run `-help`'s execution function, where `123` is an extra argument also visible to the command as a "context" of the command.
 
-Instead of extra arguments, commands can also have subcommands which when activated, perform different tasks than the main command. For example, if `subtask` was a subcommand of `-help`, calling `-help subtask` would execute `subtask`'s logic, but calling `-subtask` by itself would do nothing.
+Instead of extra arguments, commands can also have subcommands which when activated, perform different tasks than the main command. For example, if `subtask` was a subcommand of `-help`, calling `-help subtask` would execute `subtask`'s logic, but calling `-subtask` by itself would do nothing. Subcommands can have their own subcommands, too!
 
 ## Class Hierarchy
 
