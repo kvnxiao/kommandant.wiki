@@ -4,7 +4,7 @@ Welcome to the **kommandant** project wiki!
 
 Here you may find useful information regarding how to use this library.
 
-## Kommandant is Lightweight
+## Kommandant is lightweight
 
 The core module of the library requires the bare minimum in terms of dependencies to make it as lightweight as possible. It requires only a SLF4J logger implementation and Kotlin v1.10 or higher (including `kotlin-stdlib-jre8` and `kotlin-reflect`).
 
