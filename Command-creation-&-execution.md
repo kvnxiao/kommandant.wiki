@@ -10,7 +10,7 @@ Registering and activating commands requires an instance of the `Kommandant` cla
 val kommandant = Kommandant()
 ```
 
-### Creating and registering
+### Creation & registration
 
 A simple command in Kotlin which returns a string value can be defined and added to the command bank immediately like so (using a builder):
 ```kotlin
