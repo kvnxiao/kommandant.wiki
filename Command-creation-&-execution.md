@@ -1,4 +1,4 @@
-# Overview
+# Command Overview
 
 The following two sections will explain how command and subcommand creation and execution works.
 
@@ -9,6 +9,8 @@ Registering and activating commands requires an instance of the `Kommandant` cla
 ```kotlin
 val kommandant = Kommandant()
 ```
+
+### Creating and registering
 
 A simple command in Kotlin which returns a string value can be defined and added to the command bank immediately like so (using a builder):
 ```kotlin
@@ -23,6 +25,8 @@ kommandant.addCommand(CommandBuilder<String>("kotlintest").withPrefix("-").withA
 ```
 
 All commands require a `uniqueName` identifier string when registering in the bank, and no two commands may have the same unique name. Additionally, a command will fail to add if its prefix and aliases clashes with that of another command's.
+
+### Execution
 
 This command has a `uniqueName` of `"kotlintest"` and uses the prefix `-` with the alias `printargs`. This command can be executed by providing a single string input to `Kommandant#process`:
 
