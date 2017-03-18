@@ -6,7 +6,7 @@ Here you may find useful information regarding how to use this library.
 
 ## Multipurpose and Lightweight
 
-Kommandant is a command framework fit for any project, whether it may be for a command-line app or for a complex chat system.
+Kommandant is a command framework fit for any project, whether it may be for a command-line app or even for things like a complex chat system (e.g. [Discord](https://github.com/kvnxiao/kommandant-discord)).
 
 Kommandant is also lightweight. The core module of the library requires the bare minimum in terms of dependencies. It requires only an SLF4J logger implementation and Kotlin v1.10 or higher (including `kotlin-stdlib-jre8` and `kotlin-reflect`).
 
