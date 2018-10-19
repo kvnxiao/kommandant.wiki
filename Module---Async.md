@@ -1,3 +1,0 @@
-The async module of this library, **kommandant-async**, provides an extension class to the core Kommandant aggregate class which gives users the method `processAsync()` to allow command processing asynchronously, through the use of Kotlin's coroutines. All commands processed through this method yield a `Deferred<CommandResult<T>>`.
-
-**NOTE:** Please keep in mind that as of Kotlin 1.10, coroutines are still experimental and subject to change. If you wish to use asynchronous processing of commands without coroutines, you may implement it yourself easily with the use of Java's `Future`s and an `ExecutorService`.
